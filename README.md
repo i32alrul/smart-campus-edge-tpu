@@ -14,16 +14,19 @@ Trabajo de Arquitecturas Paralelas: detección y conteo de vehículos en un camp
 - Python con `pycoral` y OpenCV (`cv2`)
 - En la misma carpeta (no incluidos en el repositorio):
   - `ssd_mobilenet_v2_coco_quant_postprocess_edgetpu.tflite`
-  - `coco_labels.txt`
-  - `video_campus1.mp4`
+  - `video_prueba.mp4`
 
 ## Ejecución
 
 ```
-python monitorizacion.py
+python detector.py
 ```
 
 Pulsa `q` para salir.
+
+## Extracción de imágenes
+
+`extraer_fotos.py` guarda un fotograma por segundo de un vídeo en `dataset_campus/`.
 
 ## Nota sobre el entrenamiento
 

@@ -2,3 +2,4 @@
 *.tflite
 __pycache__/
 .env
+dataset_campus/
